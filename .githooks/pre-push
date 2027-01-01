@@ -1,0 +1,6 @@
+#!/bin/sh
+# main에 push하면 바로 배포된다. 그 직전에만 전체 검사를 돌린다(다른 브랜치 push는 그냥 지나간다)
+while read -r _ _ remote_ref _; do
+	[ "$remote_ref" = refs/heads/main ] && exec bun run verify </dev/null
+done
+exit 0

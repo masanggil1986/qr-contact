@@ -2,9 +2,8 @@
 	"mcpServers": {
 		"svelte": {
 			"type": "stdio",
-			"command": "npx",
-			"env": {},
-			"args": ["-y", "@sveltejs/mcp"]
+			"command": "bunx",
+			"args": ["@sveltejs/mcp"]
 		}
 	}
 }
