@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { toPngDataUrl, toSvgString } from '$lib/qr';
+	import { toPngDataUrl, toSvgString } from '#lib/qr.ts';
 
 	let { data, filename = 'contact' }: { data: string; filename?: string } = $props();
 

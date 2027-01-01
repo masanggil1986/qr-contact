@@ -16,7 +16,7 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 			adapter: adapter(),
-			prerender: {
+			paths: {
 				// canonical·OG·sitemap이 전부 이 origin을 참조한다. 실제 배포 도메인으로 교체할 것.
 				origin: 'https://qrcard.lunary.ai.kr'
 			}

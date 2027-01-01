@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import ContactForm from '$lib/components/ContactForm.svelte';
-	import LunaryPromo from '$lib/components/LunaryPromo.svelte';
-	import QrPreview from '$lib/components/QrPreview.svelte';
-	import { buildVCard } from '$lib/vcard';
-	import { emptyContact, type Contact } from '$lib/types';
+	import ContactForm from '#lib/components/ContactForm.svelte';
+	import LunaryPromo from '#lib/components/LunaryPromo.svelte';
+	import QrPreview from '#lib/components/QrPreview.svelte';
+	import { buildVCard } from '#lib/vcard.ts';
+	import { emptyContact, type Contact } from '#lib/types.ts';
 
 	let contact = $state<Contact>({ ...emptyContact });
 	let vcard = $derived(contact.name.trim() ? buildVCard(contact) : '');

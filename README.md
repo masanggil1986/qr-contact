@@ -21,7 +21,7 @@ bun run dev        # 개발 서버 (http://localhost:5173)
 ## 테스트 · 검증
 
 ```sh
-bun run test:unit -- --run   # 단위 테스트 (vCard 생성 로직)
+bun run test:unit   # 단위 테스트 (vCard 생성 로직)
 bun run test:e2e             # Playwright e2e
 bun run check                # svelte-check 타입 검사
 bun run lint                 # prettier + eslint

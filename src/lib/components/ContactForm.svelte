@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Contact } from '$lib/types';
+	import type { Contact } from '#lib/types.ts';
 
 	let { contact = $bindable() }: { contact: Contact } = $props();
 
